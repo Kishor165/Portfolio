@@ -4,7 +4,6 @@
 </p>
 <h3 align="center">Java Full Stack Developer</h3>
 <p align="center">  
-  
   Building responsive web applications and scalable backend systems with Java and modern web technologies.
 </p>
 <p align="center">
