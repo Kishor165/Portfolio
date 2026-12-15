@@ -7,7 +7,7 @@
   Building responsive web applications and scalable backend systems with Java and modern web technologies.
 </p>
 <p align="center">
-  <a href="https://kishorkumar-app.vercel.app/">🌐 Live Portfolio</a> •
+  <a href="https://kishor-portfolio-mu.vercel.app/">🌐 Live Portfolio</a> •
   <a href="https://github.com/Kishor165">GitHub</a> •
   <a href="https://linkedin.com/in/kishorkumar28">LinkedIn</a>
 </p>
